@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#1C1917" />
+  <rect x="28" y="28" width="456" height="456" rx="74" fill="none" stroke="#9A3412" stroke-width="6" />
+  <!-- Compass / Tome Emblem -->
+  <circle cx="256" cy="256" r="142" fill="none" stroke="#E2DACB" stroke-width="5" stroke-opacity="0.35" />
+  <path
+    d="M256 96 L288 224 L416 256 L288 288 L256 416 L224 288 L96 256 L224 224 Z"
+    fill="#FBF9F5"
+  />
+  <path
+    d="M256 144 L274 238 L368 256 L274 274 L256 368 L238 274 L144 256 L238 238 Z"
+    fill="#9A3412"
+  />
+  <circle cx="256" cy="256" r="24" fill="#FBF9F5" />
+</svg>

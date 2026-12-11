@@ -1,0 +1,313 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Manrope', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #fbf9f5;
+    color: #1c1917;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html.dark body {
+    background-color: #121110;
+    color: #f0ebe1;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  [tabindex]:focus-visible {
+    outline: 2px solid #9a3412;
+    outline-offset: 2px;
+  }
+
+  html.dark a:focus-visible,
+  html.dark button:focus-visible,
+  html.dark input:focus-visible,
+  html.dark select:focus-visible,
+  html.dark textarea:focus-visible,
+  html.dark [tabindex]:focus-visible {
+    outline-color: #fb923c;
+  }
+}
+
+.skip-to-content {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  padding: 0.65rem 1rem;
+  background-color: #9a3412;
+  color: #ffffff;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border-radius: 0 0 0.5rem 0;
+}
+
+.skip-to-content:focus {
+  left: 0.75rem;
+  top: 0.75rem;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-sans-ui {
+  font-family: var(--font-sans);
+}
+
+.font-mono-num {
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Editorial prose styling for cleaned MediaWiki HTML */
+.codex-prose {
+  font-size: var(--codex-font-size, 1rem);
+  line-height: 1.75;
+  color: #292524;
+  overflow-wrap: anywhere;
+}
+
+html.dark .codex-prose {
+  color: #e2dbd0;
+  letter-spacing: 0.008em;
+}
+
+.codex-prose > p:first-of-type::first-letter {
+  font-family: var(--font-display);
+  font-size: 3.1rem;
+  font-weight: 600;
+  line-height: 0.85;
+  float: left;
+  margin-right: 0.6rem;
+  margin-top: 0.25rem;
+  color: #9a3412;
+}
+
+html.dark .codex-prose > p:first-of-type::first-letter {
+  color: #ea580c;
+}
+
+.codex-prose h2,
+.codex-prose h3,
+.codex-prose h4 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: #1c1917;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  line-height: 1.25;
+  scroll-margin-top: 5.5rem;
+  text-wrap: balance;
+}
+
+html.dark .codex-prose h2,
+html.dark .codex-prose h3,
+html.dark .codex-prose h4 {
+  color: #f5f0e6;
+}
+
+.codex-prose h2 {
+  font-size: 1.75rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid #e2dacb;
+}
+
+html.dark .codex-prose h2 {
+  border-bottom-color: #2c2825;
+}
+
+.codex-prose h3 {
+  font-size: 1.4rem;
+}
+
+.codex-prose h4 {
+  font-size: 1.2rem;
+}
+
+.codex-prose p {
+  margin-bottom: 1.1rem;
+}
+
+.codex-prose ul,
+.codex-prose ol {
+  margin: 0.85rem 0 1.25rem 1.35rem;
+}
+
+.codex-prose ul {
+  list-style-type: disc;
+}
+
+.codex-prose ol {
+  list-style-type: decimal;
+}
+
+.codex-prose li {
+  margin-bottom: 0.4rem;
+  padding-left: 0.2rem;
+}
+
+.codex-prose a[data-wiki-page] {
+  color: #9a3412;
+  text-decoration: underline;
+  text-decoration-color: rgba(154, 52, 18, 0.35);
+  text-underline-offset: 3px;
+  font-weight: 500;
+  transition: color 150ms ease, text-decoration-color 150ms ease;
+}
+
+.codex-prose a[data-wiki-page]:hover {
+  color: #7c2d12;
+  text-decoration-color: #7c2d12;
+}
+
+html.dark .codex-prose a[data-wiki-page] {
+  color: #fb923c;
+  text-decoration-color: rgba(251, 146, 60, 0.35);
+}
+
+html.dark .codex-prose a[data-wiki-page]:hover {
+  color: #fdba74;
+  text-decoration-color: #fdba74;
+}
+
+.codex-prose span[data-wiki-missing="true"] {
+  color: #78716c;
+  text-decoration: underline dotted;
+  text-decoration-color: rgba(120, 113, 108, 0.45);
+  text-underline-offset: 3px;
+  cursor: help;
+}
+
+html.dark .codex-prose span[data-wiki-missing="true"] {
+  color: #9c9489;
+}
+
+.codex-prose blockquote {
+  margin: 1.5rem 0;
+  padding: 1rem 0;
+  border-top: 1px solid #e2dacb;
+  border-bottom: 1px solid #e2dacb;
+  font-family: var(--font-display);
+  font-size: 1.25em;
+  font-style: italic;
+  color: #44403c;
+}
+
+html.dark .codex-prose blockquote {
+  border-color: #2c2825;
+  color: #d6cfc4;
+}
+
+.codex-prose .codex-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 1.5rem 0;
+  border: 1px solid #e2dacb;
+  border-radius: 0.5rem;
+}
+
+html.dark .codex-prose .codex-table-wrap {
+  border-color: #2c2825;
+}
+
+.codex-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92em;
+  font-variant-numeric: tabular-nums;
+}
+
+.codex-prose th,
+.codex-prose td {
+  padding: 0.65rem 0.9rem;
+  text-align: left;
+  border-bottom: 1px solid #e2dacb;
+  vertical-align: top;
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+
+.codex-prose th:first-child,
+.codex-prose td:first-child {
+  white-space: nowrap;
+}
+
+html.dark .codex-prose th,
+html.dark .codex-prose td {
+  border-bottom-color: #2c2825;
+}
+
+.codex-prose th {
+  background-color: #f3efe6;
+  font-weight: 600;
+  color: #1c1917;
+}
+
+html.dark .codex-prose th {
+  background-color: #1b1917;
+  color: #f5f0e6;
+}
+
+.codex-prose tr:last-child td {
+  border-bottom: none;
+}
+
+.codex-prose figure.codex-inline-figure {
+  margin: 1.5rem 0;
+  border: 1px solid #e2dacb;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  background-color: #f3efe6;
+  max-width: 24rem;
+}
+
+html.dark .codex-prose figure.codex-inline-figure {
+  border-color: #2c2825;
+  background-color: #1b1917;
+}
+
+.codex-prose figure.codex-inline-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.codex-prose figure.codex-inline-figure figcaption {
+  padding: 0.55rem 0.85rem;
+  font-size: 0.8rem;
+  color: #57534e;
+}
+
+html.dark .codex-prose figure.codex-inline-figure figcaption {
+  color: #a69e93;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

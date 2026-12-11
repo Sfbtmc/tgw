@@ -1,0 +1,6 @@
+{
+  "name": "The Great Way — Кодекс сервера",
+  "description": "Читаемый справочник правил, рас, классов, магии, лора и интерактивная карта мира для D&D-сервера The Great Way.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
