@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/articleview.tsx","./src/components/bookmarksview.tsx","./src/components/codexicon.tsx","./src/components/directoryview.tsx","./src/components/homeview.tsx","./src/components/searchmodal.tsx","./src/components/worldmapview.tsx","./src/services/codexstore.ts","./src/types/codex.ts"],"version":"5.9.3"}
